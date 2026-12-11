@@ -31,7 +31,7 @@
   "dependencies": {
     "@ava-pay/agent": "*",
     "@fastify/rate-limit": "^10.3.0",
-    "@fastify/static": "^10.1.0",
+    "@fastify/static": "^10.1.12",
     "fastify": "^5.12.4"
   },
   "devDependencies": {
